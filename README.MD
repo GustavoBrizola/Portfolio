@@ -6,7 +6,7 @@ For this project I decided to use *Git Submodules* to organize my work, with som
 
 The Macro-Repository creates an unified access to the project, having the Monorepo's advantages with the separate repositories benefits. Host providers can use this access to clone the project and deploy onto the internet. Separate repository deployment is still avaliable for every case.
 
-Each Submodule has all resources avaliable from an individual repository, like worktrees, branches, actions, secrets, variables, commit logs, etc. That's because Submodules are repositories pointed within another. Workflows can have an important space on each repository since there's not limit restrictions.
+Each Submodule has all resources avaliable from an individual repository, like worktrees, branches, actions, secrets, variables, commit logs, etc. That's because Submodules are repositories pointed within another repository. Workflows can have an important space on each repository since there's not limit restrictions.
 
 A repository can have an infinite sets of submodules that scales indefinitely, thus, recursively ending up in the Macro-Repository in one place. This rule applies to both Repositories and Macro-Repository.
 
